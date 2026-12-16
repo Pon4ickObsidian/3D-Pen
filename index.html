@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="">
+  <script>
+    try {
+      const saved = localStorage.getItem('3d-pen-theme');
+      if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+    } catch { /* The system preference still applies when storage is unavailable. */ }
+  </script>
+  <meta name="description" content="3D-Pen — студия цифровых 3D-ассетов для игр, визуализаций и интерактивных сцен.">
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg">
+  <title>3D-Pen — 3D-ассеты для игр и визуализаций</title>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="sliders" viewBox="0 0 24 24"><path d="M4 7h6m4 0h6M4 17h10m4 0h2M10 4v6m8 4v6"/></symbol>
+    <symbol id="box" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Zm0 9 8-4.5M12 12 4 7.5m8 4.5v9M8 5.2l8 4.5"/></symbol>
+    <symbol id="vase" viewBox="0 0 24 24"><path d="M8 3h8v3c0 3 4 6 4 10 0 3-3 5-8 5s-8-2-8-5c0-4 4-7 4-10V3Zm0 3h8m-3 0c0 5-5 8-5 13m7-9c0 4-3 7-3 11"/></symbol>
+    <symbol id="search-icon" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4 4"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+    <symbol id="share" viewBox="0 0 24 24"><path d="M12 16V3m-4 4 4-4 4 4M5 11v9h14v-9"/></symbol>
+    <symbol id="message" viewBox="0 0 24 24"><path d="M4 5h16v12H9l-5 4zm4 5h8m-8 3h5"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="m7 3 3 5-2 2c1 3 3 5 6 6l2-2 5 3c0 2-1 4-3 4C10 21 3 14 3 6c0-2 2-3 4-3Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.7 14.2A9 9 0 0 1 9.8 3.3a9 9 0 1 0 10.9 10.9Z"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+  </svg>
+
+  <m3e-theme id="site-theme" color="#b5d841" scheme="auto" variant="fidelity" motion="expressive" strong-focus>
+    <div class="viewport">
+      <header class="topbar">
+        <div class="wrap topbar-inner">
+          <a class="brand" href="#home" aria-label="3D-Pen — на главную"><svg class="brand-icon icon" aria-hidden="true"><use href="#vase"/></svg><span>3D-Pen</span></a>
+          <nav class="site-nav" aria-label="Разделы сайта">
+            <a href="#catalog">Каталог</a>
+            <a href="#about">О студии</a>
+            <a href="#contacts">Контакты</a>
+          </nav>
+          <div class="topbar-actions">
+            <m3e-icon-button id="theme-toggle" variant="tonal" aria-label="Переключить тему"><svg class="icon" aria-hidden="true"><use href="#moon"/></svg></m3e-icon-button>
+            <m3e-button variant="outlined" href="#contacts">Как заказать <svg class="icon" slot="trailing-icon" aria-hidden="true"><use href="#arrow"/></svg></m3e-button>
+          </div>
+        </div>
+      </header>
+
+      <main id="content">
+          <div class="wrap page">
+            <section class="hero" id="home" aria-labelledby="hero-title">
+              <div class="hero-copy">
+                <p class="eyebrow hero-label">Студия 3D-ассетов</p>
+                <h1 class="hero-title" id="hero-title" tabindex="-1">3D-модели<br><span>для игр.</span></h1>
+                <p class="intro">Реквизит, окружение и интерактивные объекты для игр и визуализаций. Выберите готовый ассет или обсудите модель под свою сцену.</p>
+                <div class="actions">
+                  <m3e-button variant="filled" size="medium" href="#catalog">Смотреть каталог <svg class="icon" slot="trailing-icon" aria-hidden="true"><use href="#arrow"/></svg></m3e-button>
+                  <m3e-button variant="outlined" size="medium" href="#contacts">Заказать ассет</m3e-button>
+                </div>
+              </div>
+              <figure class="hero-art">
+                <m3e-shape class="spec-shape" name="flower" aria-hidden="true"></m3e-shape>
+                <span class="spec-index" aria-hidden="true">ВАЗА / 01</span>
+                <span class="spec-orbit" aria-hidden="true"></span>
+                <m3e-shape class="spec-spark" name="soft-boom" aria-hidden="true"></m3e-shape>
+                <img src="./assets/spiral.webp" width="636" height="836" alt="Ваза с винтовыми гранями — символ 3D-Pen" fetchpriority="high">
+                <figcaption><strong>Ваза «Спираль»</strong><span>Символ 3D-Pen</span></figcaption>
+              </figure>
+            </section>
+            <section class="section" id="catalog" aria-labelledby="catalog-title">
+              <header class="catalog-header">
+                <div>
+                  <p class="eyebrow">01 / Каталог</p>
+                  <h2 class="section-title" id="catalog-title" tabindex="-1">Каталог ассетов</h2>
+                  <p class="intro">Бесплатные модели Poly Haven: от лесного окружения до реквизита для стелс-уровня. В карточках — рендеры и ссылки на скачивание.</p>
+                </div>
+                 <m3e-form-field class="search" variant="outlined" hide-subscript="always">
+                  <svg class="icon" slot="prefix" aria-hidden="true"><use href="#search-icon"/></svg>
+                  <label slot="label" for="model-search">Поиск по каталогу</label>
+                   <input id="model-search" type="search" autocomplete="off" enterkeyhint="search">
+                </m3e-form-field>
+              </header>
+              <div class="catalog-tools">
+                <m3e-chip-set class="filters" role="group" aria-label="Категории моделей">
+                  <m3e-filter-chip value="all" selected>Все модели</m3e-filter-chip>
+                  <m3e-filter-chip value="environment">Окружение</m3e-filter-chip>
+                  <m3e-filter-chip value="props">Реквизит</m3e-filter-chip>
+                  <m3e-filter-chip value="interactive">Интерактив</m3e-filter-chip>
+                </m3e-chip-set>
+                <p id="model-count" role="status" aria-atomic="true"></p>
+              </div>
+              <div class="products" id="products"></div>
+              <div class="empty-state" id="catalog-empty" hidden>
+                <h3>Ничего не найдено</h3>
+                <p>Попробуйте другое название или сбросьте фильтры.</p>
+                <m3e-button variant="tonal" id="reset-filters">Сбросить фильтры</m3e-button>
+              </div>
+              <div class="empty-state" id="catalog-error" hidden>
+                <h3>Не удалось загрузить каталог</h3>
+                <m3e-button variant="tonal" id="retry-catalog">Попробовать снова</m3e-button>
+              </div>
+              <footer class="footer">
+                <details class="credits">
+                  <summary>Авторы и лицензии</summary>
+                  <p>Модели и превью предоставлены <a href="https://polyhaven.com/">Poly Haven</a>. Лицензия моделей — <a href="https://polyhaven.com/license">CC0</a>.</p>
+                  <ul id="asset-credits"></ul>
+                  <p>Ваза: <a href="https://commons.wikimedia.org/wiki/File:3D_PRINTED_VASE.jpg">фото Sumanbargavr</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Удалён фон, изменён цвет.</p>
+                </details>
+              </footer>
+            </section>
+
+            <section class="section" id="about" aria-labelledby="about-title">
+              <p class="eyebrow">02 / О студии</p>
+              <h2 class="section-title" id="about-title" tabindex="-1">От референса до игровой сцены</h2>
+              <p class="intro studio-intro">3D-Pen — студия цифровых 3D-ассетов в Йошкар-Оле. Создаём предметы для игровых уровней и визуализаций: от декора заднего плана до объектов, которые игрок рассматривает вблизи. Начать можно с эскиза, подборки референсов или скриншота вашей сцены.</p>
+              <div class="benefits">
+                <article class="benefit"><span class="benefit-icon" aria-hidden="true"><m3e-shape name="4-sided-cookie"></m3e-shape><svg class="icon"><use href="#sliders"/></svg></span><h3>Под стиль проекта</h3><p>Согласуем силуэт, масштаб и материалы, чтобы объект вписался в сцену.</p></article>
+                <article class="benefit"><span class="benefit-icon" aria-hidden="true"><m3e-shape name="4-leaf-clover"></m3e-shape><svg class="icon"><use href="#box"/></svg></span><h3>Один объект или набор</h3><p>Можно начать с одного ключевого предмета или собрать набор реквизита для локации.</p></article>
+                <article class="benefit"><span class="benefit-icon" aria-hidden="true"><m3e-shape name="6-sided-cookie"></m3e-shape><svg class="icon"><use href="#layers"/></svg></span><h3>Под требования проекта</h3><p>Заранее обсуждаем движок, лимит полигонов, размер текстур и формат экспорта.</p></article>
+              </div>
+              <div class="studio-process">
+                <div>
+                  <p class="eyebrow">Процесс</p>
+                  <h3>Как проходит заказ</h3>
+                  <p>Расскажите, где появится объект и как игрок его увидит: издалека, вблизи или в руках персонажа.</p>
+                  <m3e-button variant="filled" href="#contacts">Что подготовить <svg class="icon" slot="trailing-icon" aria-hidden="true"><use href="#arrow"/></svg></m3e-button>
+                </div>
+                <ol class="process-steps">
+                  <li><div><h4>Собираем требования</h4><p>Уточняем стиль, движок, масштаб и технические ограничения. Согласуем объём работы, срок и цену.</p></div></li>
+                  <li><div><h4>Согласуем форму</h4><p>Показываем черновую геометрию, чтобы проверить пропорции и силуэт до детализации.</p></div></li>
+                  <li><div><h4>Готовим ассет</h4><p>Дорабатываем сетку, UV и материалы по задаче, затем экспортируем модель в согласованном формате.</p></div></li>
+                </ol>
+              </div>
+              <div class="studio-faq">
+                <div>
+                  <p class="eyebrow">Перед заказом</p>
+                  <h3 class="section-title">Частые вопросы</h3>
+                </div>
+                <div>
+                  <details><summary>В каком формате можно получить модель?</summary><p>Зависит от проекта. Например, для игрового движка можно согласовать FBX, для веб-сцены — GLB. Укажите, куда будете импортировать модель.</p></details>
+                  <details><summary>От чего зависит цена?</summary><p>От сложности геометрии, количества вариантов и нужных материалов, текстур или анимаций. Стоимость согласуем после описания задачи.</p></details>
+                  <details><summary>Можно ли использовать ассет в коммерческой игре?</summary><p>Модели Poly Haven из каталога распространяются по CC0 и подходят для коммерческих проектов. Условия для модели на заказ обсуждаются отдельно.</p></details>
+                </div>
+              </div>
+            </section>
+
+            <section class="section contact-panel" id="contacts" aria-labelledby="contact-title">
+              <div>
+                <p class="eyebrow">03 / Контакты</p>
+                <h2 class="section-title" id="contact-title" tabindex="-1">Есть своя идея?</h2>
+                <p class="intro">Хотите заказать ассет? Эти данные помогут оценить сложность и сроки:</p>
+                <ul class="contact-checklist">
+                  <li><strong>Задача:</strong> что за объект и где он появится — на уровне, в инвентаре или в кат-сцене.</li>
+                  <li><strong>Требования:</strong> движок, формат файла, масштаб и лимиты по полигонам или текстурам, если они уже известны.</li>
+                  <li><strong>Референсы:</strong> эскиз, скриншот сцены или примеры нужного стиля.</li>
+                </ul>
+                <p class="contact-note">Если нужен объект из каталога, укажите его название и расскажите, как планируете его использовать.</p>
+              </div>
+              <div class="contact-info">
+                <h3>Адрес и связь</h3>
+                <address><strong>г. Йошкар-Ола, ул. Прохорова, 31</strong></address>
+                <div class="contact-actions">
+                  <m3e-button id="contact-email" variant="filled" href="mailto:?subject=3D-Pen"><svg class="icon" slot="icon" aria-hidden="true"><use href="#mail"/></svg><span>Подготовить письмо</span></m3e-button>
+                  <m3e-button variant="outlined" href="https://yandex.ru/maps/?rtext=~Йошкар-Ола%2C%20Прохорова%2031&amp;rtt=auto" target="_blank" rel="noopener noreferrer"><svg class="icon" slot="icon" aria-hidden="true"><use href="#pin"/></svg>Маршрут</m3e-button>
+                  <m3e-button id="contact-telegram" variant="outlined" target="_blank" rel="noopener noreferrer" hidden><svg class="icon" slot="icon" aria-hidden="true"><use href="#message"/></svg>Telegram</m3e-button>
+                  <m3e-button id="contact-vk" variant="outlined" target="_blank" rel="noopener noreferrer" hidden><svg class="icon" slot="icon" aria-hidden="true"><use href="#message"/></svg>ВКонтакте</m3e-button>
+                  <m3e-button id="contact-phone" variant="outlined" hidden><svg class="icon" slot="icon" aria-hidden="true"><use href="#phone"/></svg><span></span></m3e-button>
+                  <m3e-button id="contact-share" variant="text" hidden><svg class="icon" slot="icon" aria-hidden="true"><use href="#share"/></svg><span>Поделиться</span></m3e-button>
+                </div>
+                <p class="contact-note" id="contact-email-note">Откроется черновик письма с вопросами о заказе. Адрес получателя можно указать в почтовом приложении.</p>
+                <p class="contact-note" id="contact-status" role="status" hidden></p>
+              </div>
+            </section>
+            <footer class="footer"><strong>3D-Pen</strong><span>Студия 3D-ассетов · Учебный проект</span></footer>
+          </div>
+      </main>
+    </div>
+
+    <template id="product-template">
+      <article class="product">
+        <div class="product-media">
+          <img alt="" loading="lazy" decoding="async">
+          <p class="product-spec"></p>
+        </div>
+        <div class="product-body">
+          <p class="product-category"></p>
+          <h3 class="product-title"></h3>
+          <p class="product-description"></p>
+          <div class="product-actions"><m3e-button variant="tonal" class="asset-open">Подробнее <svg class="icon" slot="trailing-icon" aria-hidden="true"><use href="#arrow"/></svg></m3e-button></div>
+        </div>
+      </article>
+    </template>
+
+    <m3e-dialog id="asset-dialog" close-label="Закрыть карточку ассета" dismissible>
+      <span slot="header" id="asset-title">Ассет</span>
+      <div class="asset-detail">
+        <figure class="asset-reference" id="asset-reference">
+          <img id="asset-photo" alt="">
+          <figcaption>Превью Poly Haven · <a href="https://polyhaven.com/license">Модель CC0</a></figcaption>
+        </figure>
+        <p class="product-category" id="asset-category"></p>
+        <p id="asset-description"></p>
+        <div class="asset-actions">
+          <m3e-button variant="filled" id="asset-source" target="_blank" rel="noopener noreferrer"><svg class="icon" slot="icon" aria-hidden="true"><use href="#download"/></svg>Скачать на Poly Haven</m3e-button>
+          <m3e-button variant="outlined" id="asset-request" href="#contacts">Обсудить ассет</m3e-button>
+        </div>
+      </div>
+    </m3e-dialog>
+  </m3e-theme>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
